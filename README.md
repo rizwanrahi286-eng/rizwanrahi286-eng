@@ -29,8 +29,10 @@ I build modern, fast and responsive websites — from agency sites and portfolio
 | **Portfolio** | My personal portfolio — projects, skills and contact | [rizwan.weblitex.com](https://rizwan.weblitex.com) · [Repo](https://github.com/rizwanrahi286-eng/portfolio) |
 | **TaskOrbit** | Interactive task management dashboard (Express + Neon PostgreSQL) | [Repo](https://github.com/rizwanrahi286-eng/TaskOrbit) |
 | **Darbar Mahal Restaurant** | Restaurant website | [Repo](https://github.com/rizwanrahi286-eng/Darbar-Mahal-Restaurant) |
+| **UAD Motors** | Car dealership website (HTML/CSS) | [Repo](https://github.com/rizwanrahi286-eng/uad-motors) |
+| **Mini Projects** | Small HTML, CSS & JavaScript practice projects (Traffic Light, Counter) | [Repo](https://github.com/rizwanrahi286-eng/html-css-js-mini-projects) |
 
-More projects on the way — including an automotive website (UAD Motors) and JavaScript mini-projects.
+More projects coming soon.
 
 ---
 
